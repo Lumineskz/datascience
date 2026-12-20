@@ -1,0 +1,8 @@
+first line 
+second line 
+third line 
+Kishor, 60, 60, 60, 180
+Darshan, 50, 50, 50, 150
+Shulabh, 55, 55, 55, 165
+Shulabh, 1, 23, 45, 69
+Kishor, 1, 23, 45, 69
